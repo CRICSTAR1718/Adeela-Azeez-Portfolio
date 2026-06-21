@@ -1,5 +1,5 @@
 import { FiDownload } from "react-icons/fi";
-
+import fevicon from "../assets/favicon.png"
 const navLinks = [
     { href: "#about", label: "About" },
     { href: "#skills", label: "Skills" },
@@ -14,8 +14,12 @@ function Navbar() {
         <nav className="fixed top-0 z-50 w-full border-b border-[#E8DDCC]/60 bg-[#FDFCF8]/90 backdrop-blur-md">
             <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 md:px-12">
                 <a href="#" className="flex items-center gap-3">
-                    <div className="flex h-10 w-10 items-center justify-center rounded-full bg-[#C89F65] text-sm font-bold text-white">
-                        AA
+                    <div className="flex h-12 w-12 items-center justify-center rounded-full bg-[#C89F65] p-1 shadow-md">
+                        <img
+                            src={fevicon}
+                            alt="logo"
+                            className="h-10 w-10 rounded-full object-cover"
+                        />
                     </div>
                     <span className="text-lg font-bold text-[#2B2B2B]">Adeela Azeez</span>
                 </a>
