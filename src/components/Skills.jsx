@@ -28,6 +28,7 @@ function Skills() {
         <section id="skills" className="py-24 px-6 md:px-12">
             <div className="mx-auto max-w-6xl text-center">
                 <p className="section-label">Skills</p>
+                <span className="sr-only">Section: Skills</span>
                 <p className="mx-auto mt-3 max-w-xl text-base text-[#6B6761] md:text-lg">
                     Technologies I use to build modern web applications.
                 </p>

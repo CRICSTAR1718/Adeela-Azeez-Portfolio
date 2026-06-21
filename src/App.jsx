@@ -7,12 +7,16 @@ import Projects from "./components/Projects";
 import Achievements from "./components/Achievments";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
+import BackgroundDoodles from "./components/BackgroundDoodles";
 
 function App() {
     return (
-        <div className="bg-[#FDFCF8]">
+        <div>
+            
+            <BackgroundDoodles />
             <Navbar />
             <Hero />
+            <BackgroundDoodles />
             <About />
             <Skills />
             <Experience />

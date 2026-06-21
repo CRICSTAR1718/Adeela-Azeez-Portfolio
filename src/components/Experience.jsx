@@ -10,7 +10,9 @@ function Experience() {
     return (
         <section id="experience" className="py-24 px-6 md:px-12">
             <div className="mx-auto max-w-5xl">
-                <p className="section-label text-center">Experience</p>
+                <p className="section-label text-center mx-auto">Experience</p>
+
+                <span className="sr-only">Section: Experience</span>
 
                 <div className="card mt-10 flex flex-col gap-6 p-8 md:flex-row md:items-start md:gap-8">
                     <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-[#C89F65] text-white">

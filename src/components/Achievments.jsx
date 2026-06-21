@@ -11,7 +11,9 @@ function Achievements() {
     return (
         <section id="achievements" className="py-24 px-6 md:px-12">
             <div className="mx-auto max-w-6xl">
-                <p className="section-label text-center">Achievements</p>
+                <p className="section-label text-center mx-auto">Achievements</p>
+
+                <span className="sr-only">Section: Achievements</span>
 
                 <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
                     {achievements.map((item) => (

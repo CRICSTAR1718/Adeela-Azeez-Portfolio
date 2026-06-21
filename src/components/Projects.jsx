@@ -12,18 +12,23 @@ const projects = [
         title: "EduSphere",
         tech: "React • Tailwind • Node • MongoDB",
         desc: "University management system with 5 role-based dashboards and secure JWT authentication.",
+        link: "https://github.com/CRICSTAR1718/EduSphere",
+        demo:"https://edu-sphere-nu-two.vercel.app/"
     },
     {
         icon: FaHandsHelping,
         title: "SkillBridge",
         tech: "MERN Stack",
         desc: "Platform connecting NGOs with volunteers through opportunity discovery and role-based dashboards.",
+        link: "https://github.com/springboardmentor7451-lang/SkillBridge-feb-team01"
     },
     {
         icon: FaPalette,
         title: "InnerCanvas",
         tech: "HTML • CSS • JavaScript",
         desc: "Wellness platform combining mood tracking, journaling, and productivity tools.",
+        link: "https://github.com/CRICSTAR1718/InnerCanvas",
+        demo: "https://cricstar1718.github.io/InnerCanvas/"
     },
 ];
 
@@ -38,7 +43,9 @@ function Projects() {
             />
 
             <div className="mx-auto max-w-6xl">
-                <p className="section-label text-center">Projects</p>
+                <p className="section-label text-center mx-auto">Projects</p>
+
+                <span className="sr-only">Section: Projects</span>
                 <p className="mx-auto mt-3 max-w-xl text-center text-base text-[#6B6761] md:text-lg">
                     Things I have built and loved working on.
                 </p>
@@ -58,7 +65,7 @@ function Projects() {
                             {featuredProject.desc}
                         </p>
                         <div className="mt-6 flex flex-wrap gap-3">
-                            <a href="https://github.com" target="_blank" rel="noreferrer" className="btn-primary inline-flex items-center gap-2 text-sm">
+                            <a href="https://github.com/CRICSTAR1718/PrepForge" target="_blank" rel="noreferrer" className="btn-primary inline-flex items-center gap-2 text-sm">
                                 <FaGithub />
                                 GitHub
                             </a>
@@ -89,11 +96,11 @@ function Projects() {
                                 {project.desc}
                             </p>
                             <div className="mt-5 flex gap-4 text-sm font-semibold">
-                                <a href="https://github.com" target="_blank" rel="noreferrer" className="inline-flex items-center gap-1.5 text-[#C89F65] hover:underline">
+                                <a href={project.link} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1.5 text-[#C89F65] hover:underline">
                                     <FaGithub />
                                     GitHub
                                 </a>
-                                <a href="#" className="inline-flex items-center gap-1.5 text-[#6B6761] hover:text-[#C89F65]">
+                                <a href={project.demo} className="inline-flex items-center gap-1.5 text-[#6B6761] hover:text-[#C89F65]">
                                     <FaExternalLinkAlt className="text-xs" />
                                     Live Demo
                                 </a>

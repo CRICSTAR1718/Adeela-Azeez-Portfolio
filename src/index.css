@@ -8,10 +8,20 @@ html {
 body {
     margin: 0;
     padding: 0;
-    background: #fdfcf8;
+    /* background: #fdfcf8; */
     color: #2b2b2b;
     font-family: "Inter", sans-serif;
+    background-color: #F8F5F0;
+    background-image: radial-gradient(rgba(200, 159, 101, 0.35) 1.2px, transparent 1.2px);
+    background-size: 32px 32px;
+        
 }
+/* body {
+    background-color: #F8F5F0;
+    background-image: radial-gradient(rgba(200, 159, 101, 0.35) 1.2px, transparent 1.2px);
+    background-size: 32px 32px;
+} */
+
 
 * {
     box-sizing: border-box;
@@ -19,11 +29,32 @@ body {
 
 .section-label {
     color: #c89f65;
-    font-size: 0.75rem;
-    font-weight: 600;
+    font-size: 3.5 rem;
+    font-weight: 1000;
     letter-spacing: 0.15em;
     text-transform: uppercase;
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
 }
+
+.section-label::after {
+    content: "";
+    height: 2px;
+    width: 2.5rem;
+    background: #e8ddcc;
+    border-radius: 999px;
+    transform: translateY(0.1rem);
+}
+
+/* When centered, keep the underline looking good */
+.section-label.text-center::after,
+.section-label.mx-auto::after {
+    margin-left: auto;
+    margin-right: auto;
+}
+
 
 .card {
     background: #fff;

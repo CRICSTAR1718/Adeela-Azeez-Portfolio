@@ -20,7 +20,7 @@ function About() {
             <div className="mx-auto grid max-w-6xl items-center gap-12 lg:grid-cols-2">
                 <div className="card overflow-hidden p-3">
                     <img
-                        src="/images/about-photo.png"
+                        src="/images/about-photo.jpg"
                         alt="Workspace with laptop and motivational quote"
                         className="w-full rounded-2xl"
                     />
@@ -28,6 +28,7 @@ function About() {
 
                 <div>
                     <p className="section-label">About Me</p>
+                    <span className="sr-only">Section: About Me</span>
                     <h2 className="mt-2 text-3xl font-bold text-[#2B2B2B] md:text-4xl">
                         Get to know me!
                     </h2>

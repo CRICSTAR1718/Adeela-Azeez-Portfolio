@@ -5,6 +5,7 @@ function Contact() {
         <section id="contact" className="relative overflow-hidden py-24 px-6 md:px-12">
             <div className="mx-auto max-w-4xl text-center">
                 <p className="section-label">Let&apos;s Connect</p>
+                <span className="sr-only">Section: Let&apos;s Connect</span>
                 <p className="mx-auto mt-3 max-w-lg text-base text-[#6B6761] md:text-lg">
                     Open to internships, collaborations, and exciting opportunities.
                 </p>
